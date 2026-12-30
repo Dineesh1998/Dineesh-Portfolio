@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dineesh Kesavaraapu — Associate Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Dineesh Kesavaraapu, an Associate Cloud Engineer in Bangalore specializing in Microsoft Azure, Terraform IaC, CI/CD automation, observability, and cloud cost optimization." />
+  <meta property="og:title" content="Dineesh Kesavaraapu — Associate Cloud Engineer" />
+  <meta property="og:description" content="3.7 years designing scalable Azure 3-tier architectures, Terraform automation, Azure DevOps CI/CD pipelines, and enterprise observability." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B1117" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('dk-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ambient Grid, Glow & Moving Tech Stack Logos -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="tech-bg" id="tech-bg" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Dineesh Kesavaraapu Home">
+        <span class="brand-mark" aria-hidden="true">DK</span>
+        <span class="brand-text">
+          <span class="brand-name">Dineesh</span>
+          <span class="brand-role">Cloud Engineer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Architecture</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="motion-toggle" type="button" aria-label="Pause moving logo background" aria-pressed="false" title="Pause/play background logos">
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+          </svg>
+          <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="btn btn-sm btn-ghost desktop-only" id="print-btn" type="button" title="Print or save PDF summary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Print</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Architecture</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="mobile-print-link" type="button" data-print>Print / Save PDF Summary</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Cloud &amp; DevOps Opportunities · Bangalore</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Building scalable <span class="gradient-text">Azure cloud</span> infrastructure &amp; DevOps automation.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I'm <strong>Dineesh Kesavaraapu</strong>, an Associate Cloud Engineer with <strong>3.7 years of experience</strong> delivering high-availability 3-tier architectures, modular Terraform IaC, and end-to-end CI/CD pipelines—accelerating deployments by 70% while cutting infrastructure costs by 20–25%.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Architecture</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <button type="button" class="btn btn-ghost" data-copy="kdineesh43@gmail.com" data-copy-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero-socials reveal" aria-label="Social links">
+            <a href="https://github.com/Dineesh1998" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/dineesh-kesavaraapu" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:kdineesh43@gmail.com" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>kdineesh43@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <img src="assets/profile.jpg" alt="Portrait of Dineesh Kesavaraapu, Associate Cloud Engineer" width="460" height="460" />
+            </div>
+
+            <div class="floating-badge badge-top">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+              </svg>
+              <span>Azure · Terraform · CI/CD</span>
+            </div>
+
+            <div class="floating-badge badge-bottom">
+              <span class="badge-metric">3.7+</span>
+              <span class="badge-caption">Years in Cloud &amp; DevOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section class="metrics-section" aria-label="Key career impact metrics">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card reveal">
+            <span class="metric-value" data-count="70" data-suffix="%">70%</span>
+            <span class="metric-label">Faster CI/CD deployments</span>
+            <span class="metric-sub">End-to-end Azure DevOps automation</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value" data-count="60" data-suffix="%">60%</span>
+            <span class="metric-label">Less manual provisioning</span>
+            <span class="metric-sub">Automated Terraform pipelines</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value" data-count="35" data-suffix="%">35%</span>
+            <span class="metric-label">Faster incident detection</span>
+            <span class="metric-sub">Centralized observability dashboards</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value">20–25%</span>
+            <span class="metric-label">Infrastructure cost reduction</span>
+            <span class="metric-sub">VM right-sizing &amp; storage tiers</span>
+          </div>
+          <div class="metric-card reveal">
+            <span class="metric-value" data-count="100" data-suffix="%">100%</span>
+            <span class="metric-label">Repeatable IaC rollouts</span>
+            <span class="metric-sub">Modules across Dev, QA &amp; Prod</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / Profile</span>
+          <h2 class="section-title">Engineering reliable cloud foundations</h2>
+          <p class="section-desc">Focused on infrastructure that is automated, observable, secure, and cost-efficient from day one.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm a Cloud Engineer based in <strong>Bangalore, India</strong> with <strong>3.7 years of hands-on experience</strong> architecting scalable Microsoft Azure infrastructure and building DevOps automation workflows at Clinet IT Solution PVT LTD.
+            </p>
+            <p>
+              Starting in Linux and Windows system administration gave me a deep operational grounding before stepping into cloud engineering. Today, I design multi-tier Azure environments across Dev, QA, and Production using <strong>modular Terraform with remote state locking</strong>, automate releases through <strong>branch-based Azure DevOps CI/CD pipelines</strong>, and pair proactive observability with <strong>Python automation scripts</strong> to keep production systems healthy.
+            </p>
+
+            <div class="pillars-inline">
+              <div class="inline-pillar">
+                <div class="inline-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2 2 7l10 5 10-5-10-5Z"></path>
+                    <path d="m2 17 10 5 10-5"></path>
+                    <path d="m2 12 10 5 10-5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Infrastructure as Code</h3>
+                  <p>Reusable Terraform modules, remote Azure Storage backend, and state locking to eliminate configuration drift.</p>
+                </div>
+              </div>
+
+              <div class="inline-pillar">
+                <div class="inline-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Security &amp; Resilience</h3>
+                  <p>RBAC, Entra ID, Azure Key Vault secrets, NSGs, firewalls, plus Azure Backup &amp; Site Recovery strategies.</p>
+                </div>
+              </div>
+
+              <div class="inline-pillar">
+                <div class="inline-pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Observability &amp; FinOps</h3>
+                  <p>Azure Monitor, Application Insights, Log Analytics, Prometheus, Grafana, and VM/storage cost optimization.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="code-card reveal" aria-label="Terraform stack summary snippet">
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">engineer.tf</span>
+              <span class="code-lang">HCL</span>
+            </div>
+            <pre class="code-body"><code><span class="tk-kw">resource</span> <span class="tk-str">"cloud_engineer"</span> <span class="tk-str">"dineesh"</span> {
+  <span class="tk-key">name</span>        = <span class="tk-str">"Dineesh Kesavaraapu"</span>
+  <span class="tk-key">role</span>        = <span class="tk-str">"Associate Cloud Engineer"</span>
+  <span class="tk-key">location</span>    = <span class="tk-str">"Bangalore, India"</span>
+  <span class="tk-key">experience</span>  = <span class="tk-str">"3.7 years"</span>
+
+  <span class="tk-key">clouds</span>      = [<span class="tk-str">"Microsoft Azure"</span>, <span class="tk-str">"AWS"</span>]
+  <span class="tk-key">iac</span>         = <span class="tk-str">"Terraform (Modules + State Lock)"</span>
+  <span class="tk-key">cicd</span>        = [<span class="tk-str">"Azure DevOps"</span>, <span class="tk-str">"Jenkins"</span>, <span class="tk-str">"SonarQube"</span>]
+  <span class="tk-key">containers</span>  = [<span class="tk-str">"Docker"</span>]
+  <span class="tk-key">scripting</span>   = [<span class="tk-str">"Python"</span>]
+
+  <span class="tk-block">impact</span> {
+    <span class="tk-key">deployment_speed</span>    = <span class="tk-str">"+70% faster"</span>
+    <span class="tk-key">manual_provisioning</span> = <span class="tk-str">"-60%"</span>
+    <span class="tk-key">incident_detection</span>  = <span class="tk-str">"-35% MTTR"</span>
+    <span class="tk-key">cost_optimization</span>   = <span class="tk-str">"20-25% saved"</span>
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / Technical Stack</span>
+          <h2 class="section-title">Tools &amp; platforms I work with</h2>
+          <p class="section-desc">Core cloud infrastructure, automation, security, and observability technologies used in production.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by domain">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Skills</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="cloud">Cloud &amp; IaC</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="devops">DevOps &amp; CI/CD</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="security">Security &amp; Network</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ops">Monitoring &amp; Ops</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card reveal" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+              </span>
+              <h3>Cloud Platforms</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Microsoft Azure</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Azure App Services</span>
+              <span class="tag">Virtual Machines</span>
+              <span class="tag">Azure Storage</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4"></path><path d="M17 20V4"></path><path d="m3 8 4-4 4 4"></path><path d="M7 4v16"></path></svg>
+              </span>
+              <h3>Infrastructure as Code</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Terraform</span>
+              <span class="tag">Terraform Modules</span>
+              <span class="tag">Remote Backend</span>
+              <span class="tag">State Locking</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="devops">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg>
+              </span>
+              <h3>DevOps &amp; CI/CD</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Azure DevOps</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">CI/CD Pipelines</span>
+              <span class="tag">SonarQube</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="devops">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg>
+              </span>
+              <h3>Containers &amp; VCS</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Docker</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Branch-Based Workflows</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="security">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </span>
+              <h3>Networking</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Azure VNet</span>
+              <span class="tag">NSGs</span>
+              <span class="tag">Azure Load Balancer</span>
+              <span class="tag">Firewall</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="security">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </span>
+              <h3>Security, Identity &amp; DR</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Azure Key Vault</span>
+              <span class="tag">Entra ID (Azure AD)</span>
+              <span class="tag">RBAC Policies</span>
+              <span class="tag">Azure Backup</span>
+              <span class="tag">Site Recovery</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="ops">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              </span>
+              <h3>Monitoring &amp; Observability</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Azure Monitor</span>
+              <span class="tag">Application Insights</span>
+              <span class="tag">Log Analytics</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-category="ops">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              </span>
+              <h3>Automation, OS &amp; Data</h3>
+            </div>
+            <div class="tag-list">
+              <span class="tag tag-accent">Python Scripting</span>
+              <span class="tag">SQL / Azure SQL</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Windows Server</span>
+              <span class="tag">Infra &amp; Deploy Automation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / Experience</span>
+          <h2 class="section-title">Professional journey</h2>
+          <p class="section-desc">Proven track record delivering and operating production cloud infrastructure at Clinet IT Solution PVT LTD.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <div class="role-badge">Current Role</div>
+                  <h3 class="timeline-role">Associate Cloud Engineer</h3>
+                  <p class="timeline-company">Clinet IT Solution PVT LTD · Bangalore</p>
+                </div>
+                <span class="timeline-date">03/2022 – Present</span>
+              </div>
+
+              <div class="exp-groups">
+                <div class="exp-group">
+                  <h4>
+                    <span class="exp-dot" aria-hidden="true"></span>
+                    Cloud Architecture &amp; Networking
+                  </h4>
+                  <ul>
+                    <li>Architected and deployed scalable 3-tier Azure infrastructure supporting high-availability applications across Dev, QA, and Production environments.</li>
+                    <li>Provisioned and managed App Services, VNets, Storage, NSGs, and SQL Databases for production workloads.</li>
+                    <li>Configured Azure Load Balancer setups to ensure fault tolerance and high availability across backend services.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-group">
+                  <h4>
+                    <span class="exp-dot" aria-hidden="true"></span>
+                    Terraform IaC &amp; CI/CD Automation
+                  </h4>
+                  <ul>
+                    <li>Automated provisioning with reusable Terraform modules, enabling <strong>100% repeatable deployments</strong> and cutting manual provisioning by <strong>60%</strong>.</li>
+                    <li>Implemented Terraform remote backend using Azure Storage with state locking to prevent configuration drift and improve team collaboration.</li>
+                    <li>Built end-to-end branch-based Azure DevOps CI/CD pipelines with validation, artifact generation, and environment-based deployments—reducing deployment time by <strong>70%</strong>.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-group">
+                  <h4>
+                    <span class="exp-dot" aria-hidden="true"></span>
+                    Observability &amp; Scripting
+                  </h4>
+                  <ul>
+                    <li>Built enterprise monitoring dashboards using Azure Monitor, Log Analytics, and Application Insights to track system health, SLAs, and performance.</li>
+                    <li>Reduced incident detection time by <strong>35%</strong> through proactive alerting and centralized observability dashboards.</li>
+                    <li>Developed Python automation scripts for log parsing, system health checks, and alert management.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-group">
+                  <h4>
+                    <span class="exp-dot" aria-hidden="true"></span>
+                    Security, DR &amp; Cost Optimization
+                  </h4>
+                  <ul>
+                    <li>Implemented RBAC policies, Azure Key Vault secret management, and Microsoft Entra ID (Azure AD) access policies and group-based permissions.</li>
+                    <li>Established Azure Backup and Azure Site Recovery strategies for business continuity and disaster recovery readiness.</li>
+                    <li>Led VM right-sizing and storage tier optimization initiatives, achieving <strong>20–25% cost reduction</strong> across environments.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker marker-muted" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">System Administration</h3>
+                  <p class="timeline-company">Clinet IT Solution PVT LTD</p>
+                </div>
+                <span class="timeline-date">03/2022 – 08/2022</span>
+              </div>
+              <ul class="simple-list">
+                <li>Administered Linux and Windows servers supporting enterprise applications to maintain high availability and stable operations.</li>
+                <li>Managed user access control, system patching, and OS updates to keep infrastructure secure and compliant with organizational policies.</li>
+                <li>Monitored server health and performance, resolving L1/L2 infrastructure incidents to sustain uptime and operational reliability.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project & Interactive Architecture -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / Featured Project</span>
+          <h2 class="section-title">Scalable Azure Infrastructure for E-Commerce</h2>
+          <p class="section-desc">Interactive 3-tier production cloud architecture supporting a .NET-based e-commerce application (03/2022 – Present).</p>
+        </div>
+
+        <div class="arch-shell reveal">
+          <div class="arch-topbar">
+            <div class="arch-title-wrap">
+              <span class="arch-pill">Production Case Study</span>
+              <span class="arch-meta">.NET E-Commerce · 3-Tier HA · 70% Less Manual Deployment</span>
+            </div>
+            <span class="arch-hint">Click any layer to inspect</span>
+          </div>
+
+          <div class="arch-canvas" role="group" aria-label="Interactive Azure 3-tier architecture diagram">
+            <div class="arch-flow">
+              <button class="arch-node is-active" type="button" data-layer="network">
+                <span class="node-step">01</span>
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </span>
+                <span class="node-name">Edge &amp; VNet</span>
+                <span class="node-sub">Firewall · NSGs · Load Balancer</span>
+              </button>
+
+              <span class="arch-arrow" aria-hidden="true">→</span>
+
+              <button class="arch-node" type="button" data-layer="compute">
+                <span class="node-step">02</span>
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </span>
+                <span class="node-name">Web &amp; App Tier</span>
+                <span class="node-sub">App Services · Virtual Machines</span>
+              </button>
+
+              <span class="arch-arrow" aria-hidden="true">→</span>
+
+              <button class="arch-node" type="button" data-layer="data">
+                <span class="node-step">03</span>
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                </span>
+                <span class="node-name">Data &amp; Storage</span>
+                <span class="node-sub">Azure SQL · Storage Accounts</span>
+              </button>
+            </div>
+
+            <div class="arch-cross-label">Cross-Cutting Platform Layers</div>
+
+            <div class="arch-platform-grid">
+              <button class="arch-node arch-node-sm" type="button" data-layer="iac">
+                <span class="node-name">Terraform IaC</span>
+                <span class="node-sub">Modules · Remote State Lock</span>
+              </button>
+              <button class="arch-node arch-node-sm" type="button" data-layer="cicd">
+                <span class="node-name">Azure DevOps CI/CD</span>
+                <span class="node-sub">Build · Test · Env Releases</span>
+              </button>
+              <button class="arch-node arch-node-sm" type="button" data-layer="security">
+                <span class="node-name">Key Vault &amp; IAM</span>
+                <span class="node-sub">Secrets · Certs · RBAC</span>
+              </button>
+              <button class="arch-node arch-node-sm" type="button" data-layer="observability">
+                <span class="node-name">Monitor &amp; Python</span>
+                <span class="node-sub">App Insights · Log Alerts</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="arch-inspector" id="arch-inspector" aria-live="polite">
+            <div class="inspector-head">
+              <div>
+                <span class="inspector-tag" id="inspector-tag">Layer 01 · Networking &amp; High Availability</span>
+                <h3 id="inspector-title">Azure VNet, NSGs &amp; Load Balancer</h3>
+              </div>
+              <span class="inspector-metric" id="inspector-metric">High Availability</span>
+            </div>
+            <p id="inspector-desc">Isolated frontend, backend, and data layers inside segmented Azure Virtual Networks protected by Network Security Groups and Firewall rules. Azure Load Balancer with health probes routes traffic only to healthy backend instances for resilient production uptime.</p>
+            <div class="tag-list" id="inspector-tags">
+              <span class="tag tag-accent">Azure Load Balancer</span>
+              <span class="tag">Health Probes</span>
+              <span class="tag">Azure VNet</span>
+              <span class="tag">NSGs</span>
+              <span class="tag">Firewall</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Core Engineering Implementations -->
+        <div class="sub-section-head reveal">
+          <h3>Key Engineering Implementations</h3>
+          <p>Focused production capabilities delivered across client environments.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">01</span>
+              <span class="pillar-badge">60% Less Manual Work</span>
+            </div>
+            <h4>Modular Terraform IaC Foundation</h4>
+            <p>Reusable modules for App Services, VNets, VMs, SQL, and Storage backed by remote Azure Storage state and state locking to prevent configuration drift.</p>
+            <div class="tag-list">
+              <span class="tag">Terraform</span>
+              <span class="tag">Modules</span>
+              <span class="tag">Azure Storage</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">02</span>
+              <span class="pillar-badge">70% Faster Releases</span>
+            </div>
+            <h4>Branch-Based CI/CD Pipelines</h4>
+            <p>Automated build, test, validation, artifact generation, and staged environment deployments across Dev, QA, and Production using Azure DevOps and Jenkins.</p>
+            <div class="tag-list">
+              <span class="tag">Azure DevOps</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">SonarQube</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">03</span>
+              <span class="pillar-badge">35% Faster Detection</span>
+            </div>
+            <h4>Observability &amp; Python Automation</h4>
+            <p>Centralized SLA and performance dashboards with proactive alerting, paired with Python scripts for log parsing, health checks, and alert workflows.</p>
+            <div class="tag-list">
+              <span class="tag">Azure Monitor</span>
+              <span class="tag">App Insights</span>
+              <span class="tag">Python</span>
+            </div>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-top">
+              <span class="pillar-num">04</span>
+              <span class="pillar-badge">20–25% Cost Saved</span>
+            </div>
+            <h4>Security, DR &amp; FinOps Optimization</h4>
+            <p>Enforced RBAC, Entra ID group policies, and Key Vault secrets, implemented Backup &amp; Site Recovery, and optimized VM sizes and storage tiers.</p>
+            <div class="tag-list">
+              <span class="tag">Key Vault</span>
+              <span class="tag">Entra ID</span>
+              <span class="tag">Site Recovery</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / Education</span>
+          <h2 class="section-title">Academic background</h2>
+        </div>
+
+        <article class="edu-card reveal">
+          <div class="edu-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <div class="edu-info">
+            <h3>Bachelor of Science — Computer Science</h3>
+            <p>Sangai International University, India</p>
+          </div>
+          <span class="timeline-date">06/2017 – 06/2020</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">06 / Contact</span>
+          <h2 class="section-title">Let's build reliable infrastructure together</h2>
+          <p class="section-desc">Available for Cloud Engineer and DevOps roles, collaborations, and technical conversations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+              </div>
+              <div class="contact-body">
+                <span class="contact-label">Email</span>
+                <a href="mailto:kdineesh43@gmail.com" class="contact-value">kdineesh43@gmail.com</a>
+              </div>
+              <button class="copy-mini" type="button" data-copy="kdineesh43@gmail.com" data-copy-label="Email" aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="contact-body">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+919502389391" class="contact-value">+91 95023 89391</a>
+              </div>
+              <button class="copy-mini" type="button" data-copy="9502389391" data-copy-label="Phone" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="contact-body">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Bangalore, India</span>
+              </div>
+            </div>
+
+            <div class="contact-social-row">
+              <a href="https://linkedin.com/in/dineesh-kesavaraapu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span>LinkedIn Profile</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+              <a href="https://github.com/Dineesh1998" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span>GitHub Profile</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a quick message</h3>
+            <p class="form-note">Opens a pre-filled email draft in your mail app so it works directly with no third-party servers.</p>
+
+            <div class="form-row">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </div>
+
+            <div class="form-row">
+              <label for="sender-email">Email Address</label>
+              <input type="email" id="sender-email" name="email" placeholder="jane@company.com" required />
+            </div>
+
+            <div class="form-row">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Cloud Engineer Opportunity" required />
+            </div>
+
+            <div class="form-row">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Dineesh, I'd love to discuss..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Compose Email Draft</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Dineesh Kesavaraapu · Built with clean HTML, CSS &amp; JS</p>
+      <a href="#top" class="back-to-top">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
